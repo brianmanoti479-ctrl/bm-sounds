@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BM Sounds | Premium Bluetooth Speaker Rentals</title>
+  <style>
+    :root {
+      --bg-dark: #0a0a0f;
+      --card-bg: #14141f;
+      --gradient: linear-gradient(135deg, #00e5ff 0%, #ff007f 50%, #ff9900 100%);
+      --text-light: #ffffff;
+      --text-dim: #a0a0b8;
+      --border-color: #242438;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    body { background-color: var(--bg-dark); color: var(--text-light); line-height: 1.6; }
+
+    header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: rgba(10, 10, 15, 0.95); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid var(--border-color); }
+    .brand { font-size: 1.8rem; font-weight: 900; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: 1px; }
+    nav a { color: var(--text-light); text-decoration: none; margin-left: 25px; font-weight: 600; transition: color 0.3s; }
+    nav a:hover { color: #ff007f; }
+
+    .hero { text-align: center; padding: 100px 20px 80px; background: radial-gradient(circle at center, #1a0a2a 0%, var(--bg-dark) 70%); }
+    .hero h1 { font-size: 3.2rem; margin-bottom: 15px; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 1.25rem; color: var(--text-dim); max-width: 650px; margin: 0 auto 35px; }
+
+    .btn { display: inline-block; padding: 14px 36px; background: var(--gradient); color: #fff; font-weight: 700; text-decoration: none; border-radius: 30px; border: none; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 0 20px rgba(255, 0, 127, 0.4); }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+    .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 40px; }
+
+    .packages-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+    .card { background: var(--card-bg); padding: 35px 25px; border-radius: 16px; border: 1px solid var(--border-color); text-align: center; transition: transform 0.3s, border-color 0.3s; }
+    .card:hover { border-color: #00e5ff; transform: translateY(-5px); }
+    .card h3 { font-size: 1.6rem; margin-bottom: 10px; }
+    .card .price { font-size: 2rem; color: #00e5ff; font-weight: bold; margin-bottom: 20px; }
+    .card ul { list-style: none; margin-bottom: 30px; color: var(--text-dim); text-align: left; }
+    .card ul li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+    .card ul li::before { content: "✓"; color: #ff007f; position: absolute; left: 0; font-weight: bold; }
+
+    .booking-section { background: var(--card-bg); border-radius: 16px; border: 1px solid var(--border-color); padding: 40px; max-width: 650px; margin: 40px auto; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; color: var(--text-dim); font-weight: 600; }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 14px; background: #0a0a0f; border: 1px solid var(--border-color); border-radius: 8px; color: #fff; font-size: 1rem; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: #00e5ff; outline: none; }
+
+    footer { text-align: center; padding: 30px; border-top: 1px solid var(--border-color); color: var(--text-dim); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">BM SOUNDS</div>
+    <nav>
+      <a href="#packages">Speakers</a>
+      <a href="#book">Book Now</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Power Your Event With BM Sounds</h1>
+    <p>High-powered Bluetooth speakers delivered directly to your venue or house party. Crystal clear audio, heavy bass, zero hassle.</p>
+    <a href="#book" class="btn">Rent a Speaker</a>
+  </section>
+
+  <section class="container" id="packages">
+    <h2 class="section-title">Rental Options</h2>
+    <div class="packages-grid">
+      <div class="card">
+        <h3>Party Speaker</h3>
+        <div class="price">Standard Rig</div>
+        <ul>
+          <li>High-power battery/mains speaker</li>
+          <li>Bluetooth & Aux Connectivity</li>
+          <li>Built-in LED Party Lights</li>
+          <li>Ideal for up to 30 people</li>
+        </ul>
+        <a href="#book" class="btn">Reserve Now</a>
+      </div>
+      <div class="card">
+        <h3>Event System</h3>
+        <div class="price">Pro Sound Rig</div>
+        <ul>
+          <li>Dual Party Speakers + Link Cable</li>
+          <li>Wireless Microphone Included</li>
+          <li>Deep Bass Boost Mode</li>
+          <li>Ideal for up to 80 people</li>
+        </ul>
+        <a href="#book" class="btn">Reserve Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="book">
+    <h2 class="section-title">Hire Your Sound System</h2>
+    <div class="booking-section">
+      <form id="rentalForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone / WhatsApp Number</label>
+          <input type="tel" id="phone" placeholder="+254 700 000000" required>
+        </div>
+        <div class="form-group">
+          <label for="package">Select Equipment</label>
+          <select id="package">
+            <option value="Party Speaker">Party Speaker (Single Unit)</option>
+            <option value="Event System">Event System (Dual Setup + Mic)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="date">Event Date</label>
+          <input type="date" id="date" required>
+        </div>
+        <div class="form-group">
+          <label for="notes">Event Location / Special Requests</label>
+          <textarea id="notes" rows="3" placeholder="Specify event area and rental duration..."></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%;">Submit Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 BM Sounds / BM Distributors. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('rentalForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you for your inquiry! BM Sounds will contact you shortly via WhatsApp or Phone.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
